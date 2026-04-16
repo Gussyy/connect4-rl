@@ -1,0 +1,44 @@
+{
+  "study": "Connect 4 RL: PPO vs GRPO",
+  "model_params": 10504,
+  "training_steps": 20000,
+  "ppo": {
+    "method": "PPO",
+    "final_win_rate": 0.975,
+    "total_time_sec": 628.4597289562225,
+    "avg_step_time_sec": 1.3426090977824152,
+    "peak_gpu_mb": 24.8837890625,
+    "total_games": 20032,
+    "params": 10504
+  },
+  "grpo": {
+    "method": "GRPO",
+    "final_win_rate": 0.96,
+    "total_time_sec": 6385.4895050525665,
+    "avg_step_time_sec": 19.701064732128057,
+    "peak_gpu_mb": 25.70751953125,
+    "total_games": 20032,
+    "params": 10504
+  },
+  "competition": {
+    "grpo_wins": 1000,
+    "total": 1000,
+    "ppo_wins": 0,
+    "ppo_win_rate": 0.0,
+    "grpo_win_rate": 1.0,
+    "draws": 0,
+    "draw_rate": 0.0
+  },
+  "compute_comparison": {
+    "ppo_total_time_sec": 628.4597289562225,
+    "grpo_total_time_sec": 6385.4895050525665,
+    "ppo_avg_step_time": 1.3426090977824152,
+    "grpo_avg_step_time": 19.701064732128057,
+    "ppo_peak_gpu_mb": 24.8837890625,
+    "grpo_peak_gpu_mb": 25.70751953125,
+    "ppo_total_games": 20032,
+    "grpo_total_games": 20032,
+    "time_ratio": 10.160538871214403
+  },
+  "total_study_time_sec": 7029.522050619125
+}
